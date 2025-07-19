@@ -1,5 +1,7 @@
 # sveltekit-convex-clerk
 
+![Example of SvelteKit + Convex + Clerk working with SSR](demo.png)
+
 This is a working integration of SvelteKit, Convex, and Clerk with proper server-side rendering and data fetching.
 
 ## Getting Started
