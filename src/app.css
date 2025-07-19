@@ -1,0 +1,16 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/forms";
+@plugin "daisyui" {
+  themes: cmyk --default;
+}
+@plugin "daisyui/theme" {
+  name: "cmyk";
+  default: true;
+  --color-primary: oklch(50% 0.2 250);
+  --color-primary-content: oklch(98% 0.02 0);
+}
+
+/* Font */
+body {
+  font-family: "Geist", system-ui;
+}
